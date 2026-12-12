@@ -1,0 +1,5 @@
+[workspace]
+resolver = "2"
+members = ["ebpf-hello", "ebpf-hello-common"]
+# The eBPF crate targets bpfel-unknown-none and is built from ebpf-hello/build.rs.
+exclude = ["ebpf-hello-ebpf"]

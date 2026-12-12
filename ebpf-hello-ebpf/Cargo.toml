@@ -1,0 +1,23 @@
+[package]
+name = "ebpf-hello-ebpf"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aya-ebpf = "0.1"
+aya-log-ebpf = "0.1"
+
+[[bin]]
+name = "ebpf-hello"
+path = "src/main.rs"
+
+[profile.dev]
+opt-level = 3
+overflow-checks = false
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+
+# Standalone workspace: built for the BPF target, not with the host workspace.
+[workspace]

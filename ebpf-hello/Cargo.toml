@@ -1,0 +1,15 @@
+[package]
+name = "ebpf-hello"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+
+[dependencies]
+ebpf-hello-common = { path = "../ebpf-hello-common" }
+anyhow = "1"
+aya = "0.13"
+aya-log = "0.2"
+libc = "0.2"
+log = "0.4"
+env_logger = "0.11"
+tokio = { version = "1", features = ["macros", "rt", "rt-multi-thread", "net", "signal"] }
